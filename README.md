@@ -16,7 +16,7 @@ legend, dynamically counted pixel statistics, and a five-box layout
 g++ main.cpp -o PixelArtGallery.exe -O2 -std=c++17 -I C:/raylib/raylib/src -L C:/raylib/raylib/src -lraylib -lopengl32 -lgdi32 -lwinmm -static
 
 ## Run
-PixelArtGallery.exe
+main.exe
 
 ## Output
 ![Output](output.png)
